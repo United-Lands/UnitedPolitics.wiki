@@ -22,7 +22,7 @@ Necessary permission: `united.politics.admin`
 ## Reputation commands
 
 * `/upa reputation ...`
-    * `create <observer> <subjecte> <key> <value>` — Creates a new reputation record, defining an opinion of value `<value>` that `<observer>` has of `<subject>`. The record base values will be pulled from the config section named `record_definitions.<key>`. _Example: "/uta reputation create SomeNation SomeTown paid-tribute 20" will create a record where SomeTown will have a reputation of 20 with SomeNation for having paid tribute._
+    * `create <observer> <subject> <key> <value>` — Creates a new reputation record, defining an opinion of value `<value>` that `<observer>` has of `<subject>`. The record base values will be pulled from the config section named `record_definitions.<key>`. _Example: "/uta reputation create SomeNation SomeTown paid-tribute 20" will create a record where SomeTown will have a reputation of 20 with SomeNation for having paid tribute._
     * `set <observer> <subject> <key> <value>` — Sets the reputation record to `<value>` between `<observer>` and `<subject>` in the provided `<key>`. Will throw an error if no existing record can be found.
     * `add <observer> <subject> <key> <value>` — Adds `<value>` to the reputation record between `<observer>` and `<subject>` in the provided `<key>`. Will throw an error if no existing record can be found.
     * `remove <observer> <subject> <key>` — Removes the record with key `<key>` between `<observer>` and `<subject>`. Will throw an error if no existing record can be found.
