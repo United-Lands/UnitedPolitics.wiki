@@ -8,6 +8,9 @@ Currently supported geopolitical plugins for actor tracking are:
 Currently supported plugins for events/actions that influence reputation:
 * UnitedTrade
 
+## Dependencies
+* UnitedLib: Core helper library for UnitedLands plugins
+
 ## Requirements
 * MySQL database to store reputation data
 
