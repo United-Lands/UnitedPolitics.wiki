@@ -1,5 +1,7 @@
 # Player commands
 
+Necessary permission: `united.politics.player`
+
 ## General Commands
 
 * `/opinion <observer> [subject]` — Lists all opinions of the observer entity. If an optional subject is provided, shows only the opinion of the observer about the subject.
