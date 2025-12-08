@@ -1,5 +1,9 @@
 # Player commands
 
+## General Commands
+
+* `/opinion <observer> [subject]` — Lists all opinions of the observer entity. If an optional subject is provided, shows only the opinion of the observer about the subject.
+
 ## Towny commands
 
 Commands specific to servers running UnitedPolitics in conjunction with Towny.
