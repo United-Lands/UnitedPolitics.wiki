@@ -6,7 +6,8 @@ Currently supported geopolitical plugins for actor tracking are:
 * Towny 0.102.0.0+
 
 Currently supported plugins for events/actions that influence reputation:
-* UnitedTrade
+* UnitedTrade (fulfilling / failing trade orders)
+* UnitedWar (war declarations)
 
 ## Dependencies
 * UnitedLib: Core helper library for UnitedLands plugins
