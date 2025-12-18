@@ -16,6 +16,10 @@ Each reputation record has a decay rate. Every day at a specified time, all reco
 
 **Note:** Some records may be set to have a decay of 0, meaning they will never change or be removed naturally, unless by some other mechanic.
 
+## Passthrough
+
+If enabled, changes to the opinion of an *observer* may be passed through to other actors in the geopolitical hierarchy. For example, killing a player of a town may give negative reputation with that town, but some of that negative reputation may also be passed on to the town's nation. Similarly, declaring war on a nation may pass on negative reputation to all of the nation's towns.
+
 ## Gaining reputation
 
 Reputation records are created by certain action or events. A detailed list supported by default can be found on [this page](https://github.com/United-Lands/UnitedPolitics/wiki/Supported-Actions-and-Events).
