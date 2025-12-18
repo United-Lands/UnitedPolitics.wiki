@@ -1,0 +1,1 @@
+The following actions and events are supported by UnitedPolitics by default. Some of these depend on the presence of other plugins.
