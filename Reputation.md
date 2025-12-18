@@ -18,4 +18,4 @@ Each reputation record has a decay rate. Every day at a specified time, all reco
 
 ## Gaining reputation
 
-Reputation records are created by certain action or events. A detailed list supported by default can be found on this page.
+Reputation records are created by certain action or events. A detailed list supported by default can be found on [this page](https://github.com/United-Lands/UnitedPolitics/wiki/Supported-Actions-and-Events).
